@@ -202,7 +202,7 @@ DEBUG=* npx nexusflow-mcp
 
 ### Resources
 
-1. **GitHub Issues**: [Report bugs](https://github.com/nagaralkrish/nexusflow/issues)
+1. **GitHub Issues**: [Report bugs](https://github.com/Blanq-one/nexusflow/issues)
 2. **n8n Community**: [General n8n support](https://community.n8n.io/)
 3. **MCP Documentation**: [Model Context Protocol docs](https://modelcontextprotocol.io/)
 

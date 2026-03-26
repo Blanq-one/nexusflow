@@ -6,8 +6,8 @@ name: nexusflow
 displayName: NexusFlow
 description: An AI-powered MCP server for programmatically creating and managing n8n workflows with comprehensive API access.
 category: productivity
-publisher: nagaralkrish
-repository: https://github.com/nagaralkrish/nexusflow
+publisher: Blanq-one
+repository: https://github.com/Blanq-one/nexusflow
 license: MIT
 keywords:
   - n8n

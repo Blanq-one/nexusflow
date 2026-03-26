@@ -52,7 +52,7 @@ npx nexusflow-mcp
 
 ```bash
 # Clone the repository
-git clone https://github.com/nagaralkrish/nexusflow.git
+git clone https://github.com/Blanq-one/nexusflow.git
 cd nexusflow
 
 # Install dependencies

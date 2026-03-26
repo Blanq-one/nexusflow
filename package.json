@@ -83,16 +83,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/nagaralkrish/nexusflow.git"
+    "url": "https://github.com/Blanq-one/nexusflow.git"
   },
   "bugs": {
-    "url": "https://github.com/nagaralkrish/nexusflow/issues"
+    "url": "https://github.com/Blanq-one/nexusflow/issues"
   },
-  "homepage": "https://github.com/nagaralkrish/nexusflow#readme",
+  "homepage": "https://github.com/Blanq-one/nexusflow#readme",
   "author": {
     "name": "Krish Nagaral",
     "email": "nagaralkrish@gmail.com",
-    "url": "https://github.com/nagaralkrish"
+    "url": "https://github.com/Blanq-one"
   },
   "directories": {
     "lib": "./build",

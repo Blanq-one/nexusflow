@@ -161,7 +161,7 @@ async function verifyPackage() {
     const packageJson = JSON.parse(fs.readFileSync('package.json', 'utf8'));
     log(`   📦 Package: ${packageJson.name}@${packageJson.version}`, 'blue');
     log(`   🏷️  Description: ${packageJson.description}`, 'blue');
-    log(`   🔗 Repository: https://github.com/nagaralkrish/nexusflow`, 'blue');
+    log(`   🔗 Repository: https://github.com/Blanq-one/nexusflow`, 'blue');
     log(`   📚 NPM: https://www.npmjs.com/package/${packageJson.name}`, 'blue');
   } catch (error) {
     log(`⚠️  Could not read package.json: ${error.message}`, 'yellow');

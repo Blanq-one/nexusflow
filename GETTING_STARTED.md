@@ -26,7 +26,7 @@ nexusflow
 ### Option 2: From Source
 
 ```bash
-git clone https://github.com/nagaralkrish/nexusflow.git
+git clone https://github.com/Blanq-one/nexusflow.git
 cd nexusflow
 npm install
 npm run build
@@ -152,7 +152,7 @@ The AI will create, configure, and activate the workflow for you!
 ## 🆘 Need Help?
 
 - **Documentation**: [Full README](README.md)
-- **Issues**: [GitHub Issues](https://github.com/nagaralkrish/nexusflow/issues)
+- **Issues**: [GitHub Issues](https://github.com/Blanq-one/nexusflow/issues)
 - **Community**: [n8n Community](https://community.n8n.io/)
 - **MCP Docs**: [Model Context Protocol](https://modelcontextprotocol.io/)
 
